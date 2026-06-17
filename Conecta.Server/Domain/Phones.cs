@@ -1,6 +1,6 @@
-﻿namespace Conecta.Server.Domain
+namespace Conecta.Server.Domain
 {
-    internal class Phone : Entity
+    public class Phone : Entity
     {
         private string DDI { get; set; }
         private string DDD { get; set; }

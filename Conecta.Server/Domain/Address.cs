@@ -1,6 +1,6 @@
-﻿namespace Conecta.Server.Domain
+namespace Conecta.Server.Domain
 {
-    internal class Address : Entity
+    public class Address : Entity
     {
         private string ZipCode { get; set; }
         private int Number { get; set; }

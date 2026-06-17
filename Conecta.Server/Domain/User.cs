@@ -2,12 +2,12 @@
 {
     public class User : Entity
     {
-        private string Name { get; set; }
-        private string Email { get; set; }
-        private string Password { get; set; }
-        private bool IsActive { get; set; } = false;
-        private Address[] Addresses { get; set; }
-        private Phone[] Phones { get; set; }
+        protected string Name { get; set; }
+        protected string Email { get; set; }
+        protected string Password { get; set; }
+        protected bool IsActive { get; set; } = false;
+        protected List<Address> Addresses { get; set; }
+        protected List<Phone> Phones { get; set; }
 
 
         protected User(string name, string email, string password, bool active)
@@ -16,6 +16,8 @@
             Email = email;
             Password = password;
             IsActive = true;
+            Addresses = new List<Address>();
+            Phones = new List<Phone>();
         }
 
         public static User Create(string name, string email, string passwordHash)
@@ -42,6 +44,7 @@
 
             Name = name;
             Email = email;
+            RegisterUpdate();
         }
 
         public void ChangePassword(string newPasswordHash)
@@ -49,11 +52,13 @@
             if (string.IsNullOrWhiteSpace(newPasswordHash))
                 throw new ArgumentException("New password hash cannot be null or whitespace.", nameof(newPasswordHash));
             Password = newPasswordHash;
+            RegisterUpdate();
         }
 
         public void Deactivate()
         {
             IsActive = false;
+            RegisterUpdate();
         }
     }
 }

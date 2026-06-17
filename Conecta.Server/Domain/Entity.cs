@@ -2,9 +2,9 @@
 
 public abstract class Entity
 {
-    public Guid Id { get; protected set; }
-    public DateTime CreatedAt { get; private set; }
-    public DateTime UpdatedAt { get; private set; }
+    protected Guid Id { get; set; }
+    protected DateTime CreatedAt { get; private set; }
+    protected DateTime UpdatedAt { get; private set; }
 
     protected Entity()
     {
