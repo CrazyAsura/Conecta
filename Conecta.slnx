@@ -1,0 +1,8 @@
+<Solution>
+  <Project Path="Conecta.AppHost/Conecta.AppHost.csproj" />
+  <Project Path="conecta.client/conecta.client.esproj">
+    <Build />
+  </Project>
+  <Project Path="Conecta.Server/Conecta.Server.csproj" />
+  <Project Path="Conecta.ServiceDefaults/Conecta.ServiceDefaults.csproj" />
+</Solution>

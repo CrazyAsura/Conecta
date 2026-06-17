@@ -1,0 +1,6 @@
+@Conecta.Server_HostAddress = http://localhost:5253
+
+GET {{Conecta.Server_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
