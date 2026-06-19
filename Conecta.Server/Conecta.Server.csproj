@@ -23,7 +23,6 @@
 
   <ItemGroup>
     <Folder Include="Infrastructure\" />
-    <Folder Include="WebAPI\Modules\" />
   </ItemGroup>
 
 </Project>
